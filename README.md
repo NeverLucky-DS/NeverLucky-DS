@@ -2,8 +2,6 @@
 
 <img src="./ascii.svg" width="520" alt="Кирилл Силантьев"/>
 
-<img src="./stats.svg" width="620" alt="Контрибуции за последний год"/>
-
 [почта](mailto:kirill_silantev2@mail.ru) &nbsp;·&nbsp;
 [telegram](https://t.me/Shall_be) &nbsp;·&nbsp;
 [github](https://github.com/NeverLucky-DS) &nbsp;·&nbsp;

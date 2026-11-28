@@ -22,21 +22,9 @@
 
 <img src="./hd-projects.svg" width="620" alt="проекты"/>
 
-**[Cian](https://github.com/NeverLucky-DS/Cian)** &nbsp;·&nbsp; <samp>catboost, playwright, postgres</samp><br>
-ML-пайплайн недвижимости: парсер → PostgreSQL → CatBoost на цену →<br>
-LLM-скоринг «люксовости» → просмотрщик. Данные под DVC, дампы в Parquet.
-
-**[wordlist-design](https://github.com/NeverLucky-DS/wordlist-design)** &nbsp;·&nbsp; <samp>fastapi, postgres, mistral</samp><br>
-NLP-тренажёр немецкого: LLM разбирает эссе, отдельный pipeline добирает<br>
-тематический словарь. Alembic-миграции, pytest с визуальными снапшотами.
-
 **[Closed_hub](https://github.com/NeverLucky-DS/Closed_hub)** &nbsp;·&nbsp; [hub-ml.ru](https://hub-ml.ru) &nbsp;·&nbsp; <samp>fastapi, postgres, telegram</samp><br>
 Платформа ML-сообщества: LLM-роутинг намерений, саммари событий,<br>
 HR-extract из резюме. Телеграм-бот и веб — на одном бэкенде.
-
-**[jobapply](https://github.com/NeverLucky-DS/jobapply)** &nbsp;·&nbsp; <samp>fastapi, mistral, playwright</samp><br>
-LLM-агент для откликов на ML/DS вакансии: поиск → фильтр → cover letter<br>
-от Mistral → отправка через Playwright.
 
 <details>
 <summary>прочее</summary>

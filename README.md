@@ -10,9 +10,6 @@
 [hub-ml.ru](https://hub-ml.ru)
 
 </div>
-
-<img src="./hd-about.svg" width="620" alt="о себе"/>
-
 > Студент ПМИ Финансового университета. ML / Data Science, NLP, LLM.<br>
 > Пайплайн целиком: от парсера до модели и до сервиса вокруг неё.
 

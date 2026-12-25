@@ -14,11 +14,7 @@
 и PostgreSQL — так живёт [Closed_hub](https://hub-ml.ru). Открыт к стажировкам<br>
 и проектам в ML / DS / NLP.
 
-<img src="./hd-stack.svg" width="620" alt="стек"/>
-
 <samp>python &nbsp; sql &nbsp; catboost &nbsp; scikit-learn &nbsp; pandas &nbsp; mistral &nbsp; fastapi &nbsp; postgres &nbsp; sqlalchemy &nbsp; playwright &nbsp; docker &nbsp; pytest &nbsp; uv</samp>
-
-<img src="./hd-projects.svg" width="620" alt="проекты"/>
 
 **[Closed_hub](https://github.com/NeverLucky-DS/Closed_hub)** &nbsp;·&nbsp; [hub-ml.ru](https://hub-ml.ru) &nbsp;·&nbsp; <samp>fastapi, postgres, telegram</samp><br>
 Платформа ML-сообщества: LLM-роутинг намерений, саммари событий,<br>
